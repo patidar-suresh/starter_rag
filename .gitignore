@@ -1,0 +1,13 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+models/
+.cache/
+hf_cache/
+qdrant_data/
+'@ | Set-Content -Encoding utf8 .gitignore
